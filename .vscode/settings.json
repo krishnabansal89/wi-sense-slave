@@ -1,0 +1,35 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\esp\\v5.5.1\\esp-idf",
+  "idf.pythonInstallPath": "C:\\esp_tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.portWin": "COM10",
+  "idf.toolsPathWin": "C:\\esp_tools\\",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c3"
+  },
+  "clangd.path": "C:\\esp_tools\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\esp_tools\\tools\\riscv32-esp-elf\\esp-14.2.0_20241119\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "files.associations": {
+    "format": "c",
+    "thread": "c",
+    "freertos.h": "c",
+    "gpio.h": "c",
+    "stdint.h": "c",
+    "esp_err.h": "c",
+    "sync_pulse.h": "c",
+    "csi_capture.h": "c",
+    "state_manager.h": "c",
+    "esp_timer.h": "c",
+    "esp_netif.h": "c",
+    "cstdint": "c",
+    "math.h": "c"
+  },
+  "idf.flashType": "UART"
+}
